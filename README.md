@@ -1,7 +1,7 @@
 # GPA Prediction Using Regression Techniques
 
 **AI-211: Artificial Intelligence and Machine Learning, Fall 2026, GIK Institute**
-Track: Machine Learning (ML), Section C1, Group No. [__]
+Track: Machine Learning (ML), Section C1, Group No. [https://github.com/ajlalnawaz/GPA_Predictor_AI211.git]
 
 | Member | Reg. No. |
 |---|---|
@@ -96,7 +96,7 @@ Follow section 8 of `DATASET.md`, then set `DATA_PATH` and `SYNTHETIC_DATA = Fal
 
 ## AI use disclosure
 
-An AI assistant (Claude, by Anthropic) was used to help draft the proposal and report text, and to write the notebook, the dataset generator and the documentation files. The authors reviewed and ran the code, and are responsible for the content of this repository.
+An AI assistant (Claude, by Anthropic) was used to help draft the dataset generator and the documentation files. The authors reviewed and ran the code, and are responsible for the content of this repository.
 
 ## References
 
